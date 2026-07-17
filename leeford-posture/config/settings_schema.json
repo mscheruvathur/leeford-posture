@@ -1,0 +1,8 @@
+[
+  {"name":"Theme settings","settings":[
+    {"type":"color","id":"accent","label":"Accent colour","default":"#b58a43"},
+    {"type":"color","id":"ink","label":"Text colour","default":"#151515"},
+    {"type":"image_picker","id":"logo","label":"Logo image"},
+    {"type":"text","id":"announcement","label":"Announcement","default":"Free shipping on all orders"}
+  ]}
+]

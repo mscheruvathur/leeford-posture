@@ -1,0 +1,9 @@
+<header class="site-header">
+  <div class="announcement">{{ settings.announcement }}</div>
+  <div class="page-width header-inner">
+    <a class="brand" href="{{ routes.root_url }}">{% if settings.logo != blank %}{{ settings.logo | image_url: width: 300 | image_tag: alt: shop.name }}{% else %}Leeford<span>.</span>{% endif %}</a>
+    <nav aria-label="Primary navigation"><a href="#features">Features</a><a href="#benefits">Benefits</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
+    <a class="cart-link" href="{{ routes.cart_url }}">{% render 'icon', name: 'bag' %}<span>{{ cart.item_count }}</span></a>
+  </div>
+</header>
+{% schema %}{"name":"Header","settings":[]}{% endschema %}
